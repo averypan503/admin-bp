@@ -64,7 +64,8 @@
               "buildTarget": "admin-bp:build:production"
             },
             "development": {
-              "buildTarget": "admin-bp:build:development"
+              "buildTarget": "admin-bp:build:development",
+              "proxyConfig": "proxy.conf.json"
             }
           },
           "defaultConfiguration": "development"
